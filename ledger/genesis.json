@@ -1,0 +1,24 @@
+{
+  "protocol_version": 1,
+  "chain_id": "ireport-mainnet-v1",
+  "repo_hint": "ChaiJohn216/ireport-ledger",
+  "created_at": "2026-12-29T08:27:26.364Z",
+  "default_governance": {
+    "confidence_prior_m": 3,
+    "high_confidence_min_weight": 3,
+    "high_confidence_threshold": 0.72,
+    "low_confidence_threshold": 0.38,
+    "dispute_min_weight": 5,
+    "dispute_sustain_ratio": 0.75,
+    "dispute_reject_majority": 0.5,
+    "dispute_rejected_cooldown_days": 30,
+    "initial_weight_policy": "v1-uniform"
+  },
+  "compliance_maintainers": [
+    {
+      "github_id": 128793993,
+      "github_login": "ChaiJohn216",
+      "ed25519_public_key_hex": "4ac30369f7dca9371e96eeef612061e250e075b244ac62bfc24b717c27f4e0a6"
+    }
+  ]
+}
