@@ -1,0 +1,9 @@
+{
+  "latest_seq": 0,
+  "latest_hash": "a323b4c75cb7ee1f752d59f1b25da0cbcfc545b6be98efb5dfa447e46cccee8f",
+  "rolling_root": "a323b4c75cb7ee1f752d59f1b25da0cbcfc545b6be98efb5dfa447e46cccee8f",
+  "chunks": [
+    "0000"
+  ],
+  "updated_at": "2026-12-29T08:27:26.364Z"
+}
