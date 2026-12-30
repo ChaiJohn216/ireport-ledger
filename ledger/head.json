@@ -1,9 +1,9 @@
 {
-  "latest_seq": 0,
-  "latest_hash": "a323b4c75cb7ee1f752d59f1b25da0cbcfc545b6be98efb5dfa447e46cccee8f",
-  "rolling_root": "a323b4c75cb7ee1f752d59f1b25da0cbcfc545b6be98efb5dfa447e46cccee8f",
+  "latest_seq": 1,
+  "latest_hash": "498936a78e5d05866de652ae412079fa55e88be113e529d1ddb0ac300a09fbcb",
+  "rolling_root": "337b12470e10f56877706511ebf46335004150c4e64918f53fd9fbdd88f0c88a",
   "chunks": [
     "0000"
   ],
-  "updated_at": "2026-12-29T08:27:26.364Z"
+  "updated_at": "2026-12-30T03:04:56.600Z"
 }
